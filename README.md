@@ -1,6 +1,6 @@
 # examen-informatica-preceptoria-
-
+# Datos Del Estudiante
 # Boutron Paola Alejandra
 # Tecnicatura Superior en Preceptor
-# Turno Manana 
-# fecha 10/12/26
+# **Carrera Turno Manana 
+# fecha 10/12/2
